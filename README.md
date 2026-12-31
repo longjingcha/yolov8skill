@@ -4,7 +4,7 @@
 
 **Skill Design** · 将摄像头采集、自动预标注、训练、推理、实时展示与难例回流，封装成一套可被 Agent 直接调用的 YOLO 目标检测技能包。
 
-<img width="3547" height="1182" alt="YOLOv8 Skill banner" src="https://github.com/user-attachments/assets/eb95bddb-7eb1-4cde-91e8-8d28abd24cdf" />
+<img width="3547" height="1182" alt="YOLOv8 Skill banner" src="docs/assets/skill-design-banner.jpg" />
 
 </div>
 
